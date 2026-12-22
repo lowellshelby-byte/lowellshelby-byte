@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Shelby Lowell 👋
 
-<!--
-**lowellshelby-byte/lowellshelby-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I combine customer success and account management experience with hands-on data analytics (SQL, Python, Tableau) to turn data into clear recommendations for clients, especially in healthcare. UT Dallas Data Analytics Certificate. Based in Denver, CO, and open to on-site, hybrid or remote roles.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Healthcare Operations Analytics: Patient Readmission Pipeline](https://github.com/lowellshelby-byte/Healthcare-Operations-Analytics-Patient-Readmission-Pipeline)**
+
+End-to-end analysis of 100,000+ diabetic patient encounters, from Excel profiling and SQL aggregation to Python feature engineering and an interactive Tableau dashboard for hospital administrators.
+
+**[NY Mortgage Approval Analysis (HMDA 2016-2017)](https://github.com/lowellshelby-byte/HMDA-Mortgage-Approval-Analysis)**
+
+Analysis of 446,000 mortgage applications: how income, neighborhood, lender and applicant group relate to approval, with lender-clustered confidence intervals and a 2016 replication.
+
+## Skills
+
+**Languages and tools:** Python (pandas, scikit-learn, seaborn), SQL, Excel, Tableau, Jupyter
+
+**Methods:** data cleaning, exploratory analysis, regression, dashboards, stakeholder reporting
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/shelbylowell)
