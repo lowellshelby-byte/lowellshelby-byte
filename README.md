@@ -12,6 +12,10 @@ End-to-end analysis of 100,000+ diabetic patient encounters, from Excel profilin
 
 Analysis of 446,000 mortgage applications: how income, neighborhood, lender and applicant group relate to approval, with lender-clustered confidence intervals and a 2016 replication.
 
+**[HR Analytics with SQL](https://github.com/lowellshelby-byte/hr-analytics-sql)**
+
+28 MySQL queries on performance, pay and project delivery, using CTEs, window functions, stored procedures and indexing on a synthetic 600-employee dataset.
+
 ## Skills
 
 **Languages and tools:** Python (pandas, scikit-learn, seaborn), SQL, Excel, Tableau, Jupyter
